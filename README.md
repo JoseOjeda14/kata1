@@ -46,9 +46,5 @@ En esta primera kata he creado un proyecto básico en Java con **Maven** e **Int
    La edad de Jose es de 21
    ```
 
-   *(El número varía según la fecha actual en la que se ejecute el programa.)*
-
-## Repositorio y vídeo explicativo
-
-* **Repositorio:** https://github.com/JoseOjeda14/kata1
-* **Vídeo explicativo (máx. 7 minutos):** `[AÑADIR_ENLACE_AQUÍ]`
+## Vídeo
+Enlace al vídeo de la kata 1: https://youtu.be/fRg7nTog89s
